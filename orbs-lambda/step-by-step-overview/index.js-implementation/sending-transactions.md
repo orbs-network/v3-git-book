@@ -1,3 +1,0 @@
-# Sending Transactions
-
-TODO

@@ -6,7 +6,9 @@ source,destination,intent
 /v3/overview/enhanced-execution,https://docs.orbs.network/network/execution-services,live
 /v3/overview/l3-for-advanced-trading,https://docs.orbs.network/concepts/who-executes-orders,live
 /v3/overview/white-papers-and-spec,https://docs.orbs.network/network/white-papers,live
+/v3/orbs-lambda,https://docs.orbs.network/network/lambda,live
 /v3/orbs-lambda/*,https://docs.orbs.network/network/lambda,live
+/v3/orbs-vm,https://docs.orbs.network/network/vm,live
 /v3/orbs-vm/*,https://docs.orbs.network/network/vm,live
 /v3/protocols/liquidity-hub/integration-spec,https://docs.orbs.network/dspot/swap-aggregator/typescript-sdk,live
 /v3/protocols/liquidity-hub,https://docs.orbs.network/dspot/swap-aggregator,live
@@ -24,6 +26,7 @@ source,destination,intent
 /v3/protocols/orbs-agentic,https://docs.orbs.network/ai,live
 /v3/protocols/orbs-institutional,https://docs.orbs.network/answers/banks-advanced-orders,live
 /v3/governance/orbs-dao,https://docs.orbs.network/network/dao,live
+/v3/community-projects,https://docs.orbs.network/network/archive,live
 /v3/community-projects/*,https://docs.orbs.network/network/archive,live
 /v3/*,https://docs.orbs.network/network,draft
 /orbs-network,https://docs.orbs.network/,live

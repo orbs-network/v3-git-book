@@ -163,17 +163,6 @@ export function OpenOrders() {
     </ul>
   );
 }
-  if (openOrders.length === 0) return <p>No open orders.</p>;
-  return (
-    <ul>
-      {openOrders.map((order) => (
-        <li key={order.historyKey}>
-          {order.type} · {order.id} · {order.status} <CancelButton order={order} />
-        </li>
-      ))}
-    </ul>
-  );
-}
 ```
 {% endcode %}
 {% endstep %}

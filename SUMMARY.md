@@ -1,80 +1,135 @@
 # Table of contents
 
-## Overview
+## Get started
 
-* [What is Orbs?](README.md)
-* [Layer 3 Protocol](overview/layer-3-protocol.md)
-* [Running on EVM and TON](overview/running-on-evm-and-ton.md)
-* [Enhanced Execution](overview/enhanced-execution.md)
-* [L3 for Advanced Trading](overview/l3-for-advanced-trading.md)
-* [Network Diagram](overview/network-diagram.md)
-* [White Papers and Spec](overview/white-papers-and-spec.md)
-* [Orbs PoS Universe](https://orbs-doc.gitbook.io/pos)
+* [Welcome](README.md)
+* [Quickstart: perps](quickstart/perps-exchange.md)
+* [Quickstart: limit order](quickstart/limit-order.md)
+* [Quickstart: swap](quickstart/swap.md)
+* [Get a partner ID](partner-id.md)
+* [Product names](concepts/names.md)
 
-## Orbs Lambda
+## dPERPS: Launch
 
-* [What is Orbs Lambda?](orbs-lambda/what-is-orbs-lambda.md)
-* [Network Diagram](orbs-lambda/network-diagram.md)
-* [Example Use Cases](orbs-lambda/example-use-cases.md)
-* [Step by Step Overview](orbs-lambda/step-by-step-overview/README.md)
-  * [Development Requirements](orbs-lambda/step-by-step-overview/development-requirements.md)
-  * [Select Unique ID](orbs-lambda/step-by-step-overview/select-unique-id.md)
-  * [Project Template](orbs-lambda/step-by-step-overview/project-template.md)
-  * [index.js Implementation](orbs-lambda/step-by-step-overview/index.js-implementation/README.md)
-    * [Execution Environment](orbs-lambda/step-by-step-overview/index.js-implementation/execution-environment.md)
-    * [Allowed Packages](orbs-lambda/step-by-step-overview/index.js-implementation/allowed-packages.md)
-    * [Supported Networks](orbs-lambda/step-by-step-overview/index.js-implementation/supported-networks.md)
-    * [Execution Triggers](orbs-lambda/step-by-step-overview/index.js-implementation/execution-triggers.md)
-    * [Sending Transactions](orbs-lambda/step-by-step-overview/index.js-implementation/sending-transactions.md)
-  * [Testing Locally](orbs-lambda/step-by-step-overview/testing-locally.md)
-  * [Deploying to Production](orbs-lambda/step-by-step-overview/deploying-to-production.md)
-  * [Analyzing Execution](orbs-lambda/step-by-step-overview/analyzing-execution.md)
+* [Overview](dperps.md)
+* [Launch an exchange](dperps/launch.md)
+* [Perps in your DEX](dperps/perps-in-your-dex.md)
+* [KOLs and groups](dperps/kols.md)
 
-## Orbs VM
+## dPERPS: Perps API
 
-* [What is Orbs VM?](orbs-vm/what-is-orbs-vm.md)
-* [Network Diagram](orbs-vm/network-diagram.md)
-* [Example Use Cases](orbs-vm/example-use-cases.md)
-* [Step by Step Overview](orbs-vm/step-by-step-overview/README.md)
-  * [Development Requirements](orbs-vm/step-by-step-overview/development-requirements.md)
-  * [Select Unique ID](orbs-vm/step-by-step-overview/select-unique-id.md)
-  * [Docker Image Implementation](orbs-vm/step-by-step-overview/docker-image-implementation/README.md)
-    * [Execution Environment](orbs-vm/step-by-step-overview/docker-image-implementation/execution-environment.md)
-    * [Working Directory](orbs-vm/step-by-step-overview/docker-image-implementation/working-directory.md)
-    * [Entry Point](orbs-vm/step-by-step-overview/docker-image-implementation/entry-point.md)
-    * [Health Check](orbs-vm/step-by-step-overview/docker-image-implementation/health-check.md)
-    * [status.json](orbs-vm/step-by-step-overview/docker-image-implementation/status.json.md)
-  * [Testing Locally](orbs-vm/step-by-step-overview/testing-locally.md)
-  * [Deploying to Production](orbs-vm/step-by-step-overview/deploying-to-production.md)
-  * [Analyzing Execution](orbs-vm/step-by-step-overview/analyzing-execution.md)
+* [API overview](dperps/api.md)
+* [Connection](dperps/api/connection.md)
+* [Signing and sessions](dperps/api/signing.md)
+* [Deposits and withdrawals](dperps/api/deposits-withdrawals.md)
+* [Trading](dperps/api/trading.md)
+* [Account](dperps/api/account.md)
+* [Market data](dperps/api/market-data.md)
+* [Reliability](dperps/api/reliability.md)
 
-## Powered by Orbs <a href="#protocols" id="protocols"></a>
+## dPERPS: Run a venue
 
-* [Liquidity Hub](protocols/liquidity-hub/README.md)
-  * [Integration Spec](protocols/liquidity-hub/integration-spec.md)
-* [Perpetual Hub Ultra](protocols/perpetual-hub.md)
-* [dTWAP Protocol](protocols/dtwap-protocol/README.md)
-  * [Integration Spec](protocols/dtwap-protocol/integration-spec.md)
-  * [Network Diagram](protocols/dtwap-protocol/network-diagram.md)
-  * [dTWAP Tutorial](protocols/dtwap-protocol/dtwap-tutorial.md)
-  * [FAQ](protocols/dtwap-protocol/faq.md)
-* [dLIMIT Protocol](protocols/dlimit-protocol/README.md)
-  * [Integration Spec](protocols/dlimit-protocol/integration-spec.md)
-  * [dLIMIT Tutorial](protocols/dlimit-protocol/dlimit-tutorial.md)
-  * [FAQ](protocols/dlimit-protocol/faq.md)
-* [dSLTP Protocol](protocols/dsltp-protocol.md)
-* [Orbs Agentic](protocols/orbs-agentic.md)
-* [Orbs Institutional](protocols/orbs-institutional.md)
+* [Markets](dperps/markets.md)
+* [Fees and builder share](dperps/fees.md)
+* [Security model](dperps/security.md)
+* [Builder terms](dperps/terms.md)
+* [Risk notice](dperps/risk.md)
 
-## Governance
+## dSPOT
 
-* [Orbs DAO](governance/orbs-dao.md)
+* [Overview](dspot.md)
+* [How it works](dspot/how-it-works.md)
 
-## Community Projects
+## dSPOT: Order types
 
-* [Notification Protocol](community-projects/notification-protocol/README.md)
-  * [Integrate a New Project](community-projects/notification-protocol/integrate-a-new-project.md)
-  * [Network Diagram](community-projects/notification-protocol/network-diagram.md)
-* [TON Access](community-projects/ton-access/README.md)
-  * [Network Diagram](community-projects/ton-access/network-diagram.md)
-* [TON Vote](community-projects/ton-vote.md)
+* [Swap Aggregator](dspot/swap-aggregator.md)
+  * [Swap TypeScript SDK](dspot/swap-aggregator/typescript-sdk.md)
+  * [Swap API only](dspot/swap-aggregator/api.md)
+* [Limit orders](dspot/limit-orders.md)
+* [TWAP and DCA](dspot/twap.md)
+* [Stop loss and take profit](dspot/stop-loss-take-profit.md)
+
+## dSPOT: Integrate orders
+
+* [React SDK](dspot/integrate/react-sdk.md)
+* [TypeScript SDK](dspot/integrate/typescript-sdk.md)
+* [API only](dspot/integrate/api.md)
+* [Order history and cancel](dspot/integrate/order-history.md)
+* [Partner config and fees](dspot/integrate/partner-config.md)
+
+## dSPOT: Guides
+
+* [Limit orders in React](dspot/guides/limit-orders-react.md)
+* [SL and TP in a wallet](dspot/guides/sltp-wallet.md)
+* [TWAP or recurring buys](dspot/guides/twap-recurring.md)
+* [Set your fee](dspot/guides/set-fee.md)
+* [Agent places orders](dspot/guides/ai-agent.md)
+* [Robinhood Chain](dspot/guides/robinhood-chain.md)
+* [Orders without a DEX](dspot/guides/without-a-dex.md)
+
+## dSPOT: Concepts
+
+* [How orders protect users](concepts/how-orders-protect-users.md)
+* [Who executes orders](concepts/who-executes-orders.md)
+* [Order lifecycle](concepts/order-lifecycle.md)
+* [Gas: what is free](concepts/gas.md)
+* [Fees and rev share](concepts/fees.md)
+* [Security and audits](concepts/security.md)
+
+## dSPOT: Questions
+
+* [Limit orders for a DEX](answers/limit-orders-dex.md)
+* [Stop loss without keepers](answers/stop-loss-without-keepers.md)
+* [Orders in a wallet](answers/wallet-advanced-orders.md)
+* [Price checked onchain](answers/onchain-price-enforcement.md)
+* [DCA without building](answers/dca-without-building.md)
+* [Banks and neobanks](answers/banks-advanced-orders.md)
+* [Gasless swaps](answers/gasless-swaps.md)
+
+## Build with AI
+
+* [Overview](ai.md)
+* [Agent skill](ai/skill.md)
+* [MCP servers](ai/mcp.md)
+* [llms.txt and Markdown](ai/llms-txt.md)
+* [Prompt library](ai/prompts.md)
+
+## Network: Orbs Network
+
+* [How Orbs L3 works](network.md)
+* [Execution services](network/execution-services.md)
+* [Staking and Guardians](network/staking.md)
+* [Orbs DAO](network/dao.md)
+* [White papers](network/white-papers.md)
+
+## Network: Build on L3
+
+* [Orbs Lambda](network/lambda.md)
+* [Orbs VM](network/vm.md)
+
+## Network: Archive
+
+* [Legacy protocol pages](network/legacy-protocols.md)
+* [TON projects](network/archive.md)
+
+## Reference: API reference
+
+* [Overview](api.md)
+* [Perps REST API](api/perps.md)
+* [Perps WebSocket](api/perps-ws.md)
+* [Swap Aggregator API](api/swap-aggregator.md)
+* [Order Sink API](api/order-sink.md)
+
+## Reference: Resources
+
+* [Supported chains](chains.md)
+* [Contracts and addresses](contracts.md)
+* [SDKs and packages](sdks.md)
+* [Playground](playground.md)
+
+## Reference: Help
+
+* [Errors and troubleshooting](errors.md)
+* [FAQ and questions](questions.md)
+* [Get help](help.md)
+* [Changelog](changelog.md)

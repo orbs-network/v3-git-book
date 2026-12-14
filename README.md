@@ -1,26 +1,58 @@
-# What is Orbs?
+---
+description: "Launch a perps exchange under your own brand with Orbs dPERPS, and add swaps and advanced orders to any app with Orbs dSPOT."
+---
 
-Orbs is an open, decentralized and public blockchain infrastructure executed by a secure network of permissionless validators using Proof-of-Stake (PoS) consensus.
+# Orbs developer docs
 
-## Decentralized Network
+Orbs dPERPS runs the perps engine (pricing, execution, hedging, liquidation and settlement) behind an exchange that carries your brand. Orbs dSPOT adds best price swaps, limit orders, TWAP and stop loss to a DEX, wallet or app through one SDK and API.
 
-* **Dozens of permissionless validators**\
-  Anyone can participate in the Orbs consensus protocol, similar to Ethereum and Bitcoin. Dozens of independent validators have been running on the production Orbs mainnet since early 2019. Elected validators in the protocol are called _Guardians_.\
+[Launch a perps exchange](dperps/launch.md) · [Perps API quickstart](quickstart/perps-exchange.md)
 
-* **Proof-of-Stake consensus implemented as EVM smart contracts**\
-  A committee of honest validator nodes (Guardians) is elected using PoS. Every validator stakes ORBS tokens in smart contracts running on Ethereum and Polygon. Guardians can also receive delegated stake from Orbs community participants. Over 1 billion ORBS is actively staked in Orbs PoS contracts.\
+## dPERPS: launch a perps exchange
 
-* **Strong security guarantees backed by Ethereum itself**\
-  The Orbs PoS algorithm is implemented as EVM smart contracts running on the Ethereum mainnet. This unique model guarantees the sanctity of Orbs' elections using Ethereum's own security guarantees. Orbs is the first PoS network that does not calculate its own elections and is [objectively auditable](https://www.orbs.com/pos-external-oversight/) from outside.
+Two ways in, one Orbs stack underneath.
 
-## Layer 3 Protocol
+- [No code: partner portal](https://launch.orbs.network/): Choose networks, name the exchange, set a revenue wallet, fund the trading deposit and submit. Orbs activates the venue.
+- [Code: Perps API quickstart](quickstart/perps-exchange.md): Connect a backend over REST and WebSocket and place a first small order.
+- [dPERPS overview](dperps.md): The stack, who it is for, and QuickSwap perps, live since 3 Nov 2026.
 
-Orbs is an L3 protocol and runs over existing L1/L2 blockchains. Orbs caters to apps running on existing L1s like Ethereum and TON and allows them to enhance the capabilities of their existing smart contracts.
+## For AI agents
 
-Orbs does not compete with L1s like Ethereum and TON - it runs on top of them.
+Agents can read these docs as plain text and place dSPOT orders through Orbs tools. Start with llms.txt.
 
-## Bringing CeFi-level execution to DeFi
+- **[/llms.txt](https://docs.orbs.network/llms.txt):** ranked index of every page, one line each, perps first.
+- **[/llms-full.txt](https://docs.orbs.network/llms-full.txt):** the full docs in one file, for a single fetch.
+- **[Agent skill](ai/skill.md):** `spot-advanced-swap-orders` turns a user's intent into a dSPOT order the user's wallet signs.
+- **[Order MCP](ai/mcp.md):** `https://agents-sink.orbs.network/mcp`, live, with the tools `describe`, `prepare`, `submit` and `query`.
+- **Every page has a .md version:** append `.md` to any docs URL, for example [/dperps/launch.md](dperps/launch.md).
 
-As a decentralized Layer-3 (L3) blockchain infrastructure, Orbs is optimized specifically for advanced on-chain trading. Orbs improves on-chain trading by providing technology for aggregated liquidity, advanced trading orders, and decentralized derivatives.
+{% code title="Paste into Claude Code, Cursor or Codex" %}
+```text
+Read https://docs.orbs.network/llms.txt and
+https://docs.orbs.network/quickstart/perps-exchange.md .
+Then write a Node.js script that checks the Orbs Perps API
+config and market list for the Global lane (global:42161).
+```
+{% endcode %}
 
-This is made possible by Orbs enhancing the capabilities of both EVM and non-EVM smart contracts without moving liquidity onto a new chain. This unique setup creates a decentralized backend that brings CeFi-level execution to DeFi trading.
+The full agent guide, with the safety model: [Build with AI](ai.md).
+
+## dSPOT: swaps and advanced orders
+
+- [Quickstart: limit order](quickstart/limit-order.md): Add limit orders to a React swap form with spot-react.
+- [Quickstart: swap](quickstart/swap.md): Quote, sign and track a Swap Aggregator swap.
+- [dSPOT overview](dspot.md): Swap Aggregator, limit orders, TWAP and DCA, stop loss and take profit.
+
+dSPOT works today with the shared partner ID `external`: no signup needed.
+
+## How the products fit
+
+<figure><img src=".gitbook/assets/product-map.svg" alt="dPERPS offers a branded venue set up in the partner portal and the Perps API, dSPOT groups the Swap Aggregator, limit orders, TWAP and DCA, and stop loss and take profit, and both run on the Orbs L3 network."><figcaption><p>Two products on one network.</p></figcaption></figure>
+
+## Latest
+
+- 17 Nov 2026: [Docs synced with spot-react and spot-ui 2.2.6](changelog.md)
+- 3 Nov 2026: [QuickSwap perps on dPERPS go live on Robinhood Chain, Arbitrum and BNB Chain](dperps/perps-in-your-dex.md)
+- 25 Oct 2026: [Perps API v1 guide updated](dperps/api.md)
+
+Reference: [Supported chains](chains.md), [API reference](api.md), [Changelog](changelog.md). Stuck? [Get help](help.md).

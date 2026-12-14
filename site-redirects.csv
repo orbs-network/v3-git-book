@@ -26,4 +26,5 @@ source,destination,intent
 /v3/governance/orbs-dao,https://docs.orbs.network/network/dao,live
 /v3/community-projects/*,https://docs.orbs.network/network/archive,live
 /v3/*,https://docs.orbs.network/network,draft
+/orbs-network,https://docs.orbs.network/,live
 /orbs-network/*,https://docs.orbs.network/,live
